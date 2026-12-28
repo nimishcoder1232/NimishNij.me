@@ -1,5 +1,8 @@
 <!DOCTYPE html>
 
+
+
+
 <html>
     <head>
 
@@ -8,10 +11,106 @@
         <link rel="stylesheet" href= "style.css">  
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+
+        <style>
+            .Title_Buttons{
+                width: 175px;
+                min-height: 200px;
+                margin: 20px;
+                padding: 12px;
+                box-sizing: border-box;
+                border: none;
+                border-radius: 20px;
+
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                overflow-wrap: anywhere;
+
+            }
+            .Title_Buttons a {
+                color: rgb(229, 229, 229);
+                font-family: "Roboto", sans-serif;
+                font-size: 25px;
+                text-align: center;
+                text-decoration: none;
+                
+             
+            }
+            .Title_Buttons a:hover {
+                color: #ffffff;
+                transition: 0.5s;
+                text-decoration: underline;
+                
+            }
+
+            .Title-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 12px;
+            }
+
+            .Hero-Title{
+                font-size: 60px;
+            }
+        
+        @media (max-width: 1200px){
+            .header{
+                position: sticky;
+            }
+
+            .page-buttons{
+                justify-content: center;
+            }
+
+            .Title{
+                box-sizing: border-box;
+                flex-direction: column;
+                align-items: center;
+                padding: 40px 16px 0;
+            }
+
+            .Title_Content{
+                width: 100%;
+                max-width: 500px;
+                height: auto;
+                text-align: center;
+            }
+
+            .hero-title{
+                font-size: clamp (32px,8vw, 48px);
+
+            }
+
+            .Title-cards{
+                grid-template-columns: 1fr;
+                justify-items: center;
+                row-gap: 8px;
+            }
+            
+            .Title_Buttons{
+                width: 100%;
+                max-width: 350px;
+                min-height: 0;
+                margin: 0;
+                padding: 8px;
+            }
+
+            .Title_Image img{
+                width: 100%;
+                max-width: 450px;
+                height: auto;
+                aspect-ratio: 1/1;
+            }
+        }
+        </style>
+
+       
     </head>
-    <body>
+    <body style = "background-color: rgb(14, 14, 14);">
         <div class= "header">
             <h1 class = "title-of-header"><a href="index.html">Nimish Nijhawan</a></h1>
             <div class = "page-buttons">
@@ -21,6 +120,38 @@
                 <a class = "page-button" href = "Hack.html">Hackatons</a>
                 <a class = "page-button" href = "In-Progress.html"> What I am working on</a>
                 <a class = "page-button" href = "contact.html"> Contact </a>
+            </div>
+        </div>
+
+        <div class = "Title">
+
+            <div class = "Title_Content">
+                <h2 class = "Hero-Title">Nimish Nijhawan</h2>
+                <p>15 Years Old  ·  SF Bay Area</p>
+                <p>EMBEDDED SYSTEMS · MECHATRONICS · FLIGHT CONTROL · ENGINEERING LEADERSHIP</p>
+
+                <div class = "Title-cards" >
+
+                    <div class = "Title_Buttons">
+                        <a href="TVC.html">Developing Thrust Vector Control &rarr;</a>
+                    </div>
+
+                    <div class = "Title_Buttons" style = "padding: 8px;">
+                        <a href="Robotics.html">Mechatronics and Leadership&rarr;</a>
+                    </div>
+
+                    <div class = "Title_Buttons">
+                        <a href="contact.html">Get in contact &rarr;</a>            
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+            <div class = "Title_Image">
+                <img src="images/IMG_6532-ezgif.com-speed.gif" alt="Nimish Nijhawan">
             </div>
         </div>
 

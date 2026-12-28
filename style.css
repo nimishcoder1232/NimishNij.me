@@ -82,6 +82,46 @@
     background-color: rgb(35, 35, 35);
 }
 
+.Title{
+    padding-top: 200px;
+
+    width: 100%;
+    display: flex;
+
+    gap: 20px;
+    justify-content: center;
+
+
+}
+
+.Title_Content{
+    color: white;
+    font-family: "Michroma";
+    height: 450px;
+
+}
+
+.Title_Content h2{
+    margin: 0;
+}
+
+.Title_Content p{
+    font-family: "Roboto";
+    color: rgb(214, 214, 214);
+    margin: 5px;
+}
+
+
+
+.Title_Image img{
+    width: 450px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 5%;
+}
+
+
+
 @media (max-width: 1000px){
     .header{
         height: auto;
