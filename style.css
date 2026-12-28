@@ -74,6 +74,7 @@
     box-sizing: border-box;
     text-decoration: none;
     transition: background-color 0.3s, color 0.3s;
+    line-height: 30px;
 }
 
 .page-button:active,
