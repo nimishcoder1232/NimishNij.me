@@ -56,6 +56,44 @@
             .Hero-Title{
                 font-size: 60px;
             }
+
+            .About{
+                font-size: 40px;
+                font-family: Roboto;
+                color: white;
+                margin-bottom: 0px;
+                
+            }
+
+            .about-section{
+                width: calc(100%-48px);
+                max-width: 1150px;
+                margin: 0 auto;
+                color: white;
+                text-align: left;
+            }
+
+            .about-content{
+                display: grid;
+                grid-template-columns: 1.4fr 1fr;
+                gap: 56px;
+                margin-top: 0px;
+            }
+
+            .about-text{
+                font-family: Roboto;
+                font-size: 20px;
+                line-height: 1.6;
+                color: rgb(229, 229, 229);
+            }
+            @media (max-width: 700px) {
+                .about-content {
+                    grid-template-columns: 1fr;
+                    gap: 24px;
+                } 
+            }
+
+           
         
         @media (max-width: 1200px){
             .header{
@@ -153,8 +191,31 @@
             <div class = "Title_Image">
                 <img src="images/IMG_6532-ezgif.com-speed.gif" alt="Nimish Nijhawan">
             </div>
-        </div>
 
+        </div>
+        <section class = "about-section">
+            <div class = "about-heading">
+                <h2 class = "About">About.</h2>
+            </div>
+
+            <div class = "about-content">
+                <div class = "about-text">
+                    <p>I am Nimish Nijhawan, a 15-year-old student based in the San Francisco Bay Area. My passion for engineering began in middle school and has since developed into a strong interest in advanced engineering systems.
+
+                    I am particularly fascinated by flight control systems and mechatronics. I have developed a thrust vector control (TVC) guidance system and am currently working on autonomous propulsive landing for rockets.
+
+                    I have also been actively involved in competitive robotics for nearly four years, competing in various competitions. Over the past year, I have taken on the challenge of founding and leading my own industrial robotics team.
+
+                    </p>
+                </div>
+
+                
+                
+
+            </div>
+        </section>
+
+       
     </body>
 
 </html>
