@@ -75,7 +75,7 @@
 
             .about-content{
                 display: grid;
-                grid-template-columns: 1.4fr 1fr;
+                grid-template-columns: 1fr;
                 gap: 56px;
                 margin-top: 0px;
             }
@@ -85,12 +85,66 @@
                 font-size: 20px;
                 line-height: 1.6;
                 color: rgb(229, 229, 229);
+      
             }
             @media (max-width: 700px) {
                 .about-content {
                     grid-template-columns: 1fr;
                     gap: 24px;
                 } 
+            }
+            .toolkit {
+                text-align: center;
+            }
+
+            .toolkit-list,
+            .toolkit-group ul {
+                list-style: none;
+                padding: 0;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .toolkit-list{
+                list-style: none;
+                padding: 0;
+                margin: 20px 0;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+                gap: 16px;
+                justify-items: center;
+            }
+
+            .toolkit-list > li{
+                box-sizing: border-box;
+                width: 100%;
+                max-width: 250px;
+                aspect-ratio: 1;
+                padding: 24px;
+                border-radius: 50%;
+                background-color: rgb(35, 35, 35);
+                color: rgb(229, 229, 229);
+                font-family: Roboto;
+                font-size: 18px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                overflow-wrap: anywhere;
+            }
+
+            .toolkit-group ul {
+                list-style: none;
+                padding: 0;
+                margin: 8px 0 0;
+                display: flex;
+                flex-direction: column;
+                gap: 2px;
+                font-size: 0.9em;
+                line-height: 1.2;
             }
 
            
@@ -210,9 +264,35 @@
                 </div>
 
                 
-                
-
             </div>
+        </section>
+
+        <section class = "about-section toolkit">
+            
+            <h2 class = "About">My Toolkit</h2>
+            
+
+            <ul class = "toolkit-list">
+                <li>Onshape for CAD</li>
+                <li>Fusion 360 for CAM</li>
+                <li>KICAD for PCB Design</li>
+                <li class = "toolkit_group" >
+                    Programming Languages:
+                    <ul>
+                        <li>C/C++</li>
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>HTML/CSS</li>
+                        <li>Java</li>
+                    </ul>
+
+                </li>
+            </ul>
+
+
+            
+
+
         </section>
 
        
